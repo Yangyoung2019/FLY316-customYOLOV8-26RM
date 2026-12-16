@@ -8,7 +8,7 @@
 | 输出 | 16 个候选 × 21 维（4 角点 × 2 坐标 + 目标置信度 + 4 类颜色 + 8 类图案） |
 | 依赖 | Python ≥ 3.10、PyTorch ≥ 2.5、torchvision ≥ 0.20、ultralytics 8.4.190、Pillow、numpy、opencv-python、onnx |
 
-![双画面对照示例](docs/demo_comparison.png)
+![双画面对照示例](docs/demo_comparison.png)(docs/preview_overview.jpg)
 
 ---
 
@@ -128,6 +128,7 @@ Backbone (P2/P3/P4，复用 ultralytics Conv / C2f / SPPF)
 | 9–12 | 4 个已做 `sigmoid` 的颜色分数，argmax：0 蓝、1 红、2 灰、3 紫 |
 | 13–20 | 8 个已做 `sigmoid` 的图案分数，argmax：0–7 |
 
+![测试视频抓取](docs/01_handheld.gif)(docs/02_motion.gif)(docs/03_multiple.gif)
 ---
 
 
