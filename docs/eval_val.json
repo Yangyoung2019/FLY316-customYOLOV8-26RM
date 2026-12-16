@@ -1,0 +1,65 @@
+{
+  "images": 902,
+  "true_positives": 1164,
+  "false_positives": 50,
+  "false_negatives": 26,
+  "precision": 0.9588138385502472,
+  "recall": 0.9781512605042016,
+  "count_accuracy": 0.9235033259423503,
+  "mean_corner_px": 2.375489961474942,
+  "p95_corner_px": 7.076383421740324,
+  "p95_worst_corner_per_page_px": 12.016161348642015,
+  "max_corner_px": 108.26768383192437,
+  "matched_pages_over_5px": 217,
+  "lighting": {
+    "dark_mean_below": 25,
+    "low_contrast_p90_p10_below": 40,
+    "groups": {
+      "dark": {
+        "labeled": 257,
+        "matched": 254,
+        "missed": 3,
+        "digit_correct": 253,
+        "digit_wrong": 1,
+        "recall": 0.9883268482490273,
+        "digit_accuracy": 0.9960629921259843,
+        "detected_and_digit_correct": 0.9844357976653697
+      },
+      "low_contrast": {
+        "labeled": 236,
+        "matched": 231,
+        "missed": 5,
+        "digit_correct": 230,
+        "digit_wrong": 1,
+        "recall": 0.9788135593220338,
+        "digit_accuracy": 0.9956709956709957,
+        "detected_and_digit_correct": 0.9745762711864406
+      },
+      "both": {
+        "labeled": 141,
+        "matched": 139,
+        "missed": 2,
+        "digit_correct": 138,
+        "digit_wrong": 1,
+        "recall": 0.9858156028368794,
+        "digit_accuracy": 0.9928057553956835,
+        "detected_and_digit_correct": 0.9787234042553191
+      },
+      "neither": {
+        "labeled": 838,
+        "matched": 818,
+        "missed": 20,
+        "digit_correct": 817,
+        "digit_wrong": 1,
+        "recall": 0.9761336515513126,
+        "digit_accuracy": 0.9987775061124694,
+        "detected_and_digit_correct": 0.9749403341288783
+      }
+    }
+  },
+  "digit_accuracy": 0.9982817869415808,
+  "color_accuracy": 0.993127147766323,
+  "both_accuracy": 0.9914089347079038,
+  "both_correct": 1154,
+  "end_to_end_accuracy": 0.9697478991596639
+}
